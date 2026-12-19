@@ -30,7 +30,7 @@ p {
     border: 3px solid lightgoldenrodyellow;
     background-color: lightgoldenrodyellow;
     border-radius: 12px;
-    width: 290px;
+    width: fit-content;
     display: flex;
     gap: 12px;
     margin-top: 10px;
